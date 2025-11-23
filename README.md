@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
 Hybrid Support Bot — Advanced RAG System
 A metadata-aware Retrieval-Augmented Generation project using FAISS + SentenceTransformers.
 ________________________________________
@@ -121,13 +119,3 @@ Author
 
 Sreenidhi Saji
 
-
-
-=======
-# Hybrid-RAG
-Hybrid RAG Support Bot – AI &amp; Automation Internship Challenge
->>>>>>> c2b016205f84c699396ca74da837d523727c719e
-=======
-# Hybrid-RAG
-Hybrid RAG Support Bot – AI &amp; Automation Internship Challenge
->>>>>>> c2b016205f84c699396ca74da837d523727c719e
